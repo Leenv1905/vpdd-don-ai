@@ -1,0 +1,81 @@
+{
+    "DonDangKy": {
+        "XaId": "00004",
+        "MaDonDangKy": null,
+        "NgayDangKyISO8601": "2026-07-31",
+        "GhiChu": null
+    },
+    "ChuSuDungSoHuus": [],
+    "ThuaDats": [
+        {
+            "Id": "w7er8rr74yc6",
+            "XaId": "00004",
+            "SoHieuToBanDo": 22,
+            "SoThuTuThua": 93,
+            "DienTich": 57,
+            "DienTichPhapLy": null,
+            "DiaChi": "Số 20 phố Ngũ Xã, phường Ba Đình, Hà Nội",
+            "DaMucDichs": [
+                {
+                    "Id": "3d2eb742-f965-4d3e-b934-8c6016c80a57",
+                    "SoHieuToBanDo": 22,
+                    "SoThuTuThua": 93,
+                    "LoaiMucDichSuDungDatId": null,
+                    "KyHieuMucDich": "Riêng",
+                    "DienTich": 57,
+                    "ThoiHanSuDungLauDai": false,
+                    "ThoiHanSuDung": null,
+                    "NgayHetHanSuDungISO8601": null,
+                    "DatTranhChap": false,
+                    "SuDungChung": false,
+                    "GhiChu": null,
+                    "NguonGocChiTiet": null
+                }
+            ]
+        }
+    ],
+    "Nhas": [
+        {
+            "Id": "746bda30-156a-4151-bb5b-624c8cf020c1",
+            "SoNha": null,
+            "SoTang": "02",
+            "LoaiTaiSanNhaId": null,
+            "LoaiCapNhaId": null,
+            "DienTichSan": 77.2,
+            "DienTichXayDung": 51.7,
+            "DienTichSuDung": null,
+            "DienTichSoHuuChung": null,
+            "DienTichSoHuuRieng": null,
+            "NamXayDung": null,
+            "NamHoanThanh": null
+        }
+    ],
+    "GiayChungNhans": [
+        {
+            "GiayChungNhan": {
+                "Id": "b5742214-6d0a-43e7-8485-54a935446712",
+                "LoaiGiayChungNhanId": 4,
+                "MaLoaiGiayChungNhan": "GCN QSD NHÀ Ở VÀ QSD ĐẤT Ở 90",
+                "TenLoaiGiayChungNhan": "Giấy chứng nhận QSHNƠ & QSDĐƠ theo Nghị định 90/NĐ-CP",
+                "SoHieuGiayChungNhan": "10101070103",
+                "SoHoSoGoc": null,
+                "SoVaoSo": null,
+                "SoVaoSoCu": null,
+                "NgayVaoSoISO8601": "2000-08-15",
+                "TinhTrangGiayChungNhan": 0,
+                "DaCongNhanPhapLy": 0
+            },
+            "PhapNhanId": "",
+            "ThuaDatIds": [],
+            "DaMucDichIds": [],
+            "NhaIds": []
+        }
+    ],
+    "HoSoQuets": [
+        {
+            "BucketName": "hni-kh515-new",
+            "FilePath": "aa_nhom_3/00004/260402.pdf",
+            "SoGcn": "10101070103"
+        }
+    ]
+}
